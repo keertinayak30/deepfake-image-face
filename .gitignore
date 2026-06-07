@@ -1,0 +1,29 @@
+cat > .gitignore << 'EOF'
+# Virtual environment
+deepfake-env/
+
+# Dataset — too large for GitHub
+data_subset/
+
+deepfake copy.ipynb
+app-1.ipynb
+
+# Trained models — too large
+*.keras
+*.h5
+
+# Grad-CAM output images
+gradcam_results/
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac junk
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+EOF
